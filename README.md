@@ -1,0 +1,1 @@
+This is a python project where I practiced some AI algorithms on the Iris Flower dataset available on Seaborn
